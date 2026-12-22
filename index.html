@@ -99,12 +99,12 @@
   }
   .hero::before{
     content:""; position:absolute; inset:0; z-index:0; pointer-events:none;
-    background:radial-gradient(42% 46% at 72% 50%, rgba(236,230,217,.045), transparent 70%);
+    background:radial-gradient(42% 46% at 69% 50%, rgba(236,230,217,.045), transparent 70%);
   }
   .hero-art{
-    position:absolute; z-index:1; right:-3vw; top:50%;
-    width:min(58vw, 78vh, 730px);
-    width:min(58vw, 78svh, 730px);
+    position:absolute; z-index:1; right:clamp(1.5rem, 3vw, 3.75rem); top:50%;
+    width:min(52vw, 74vh, 680px);
+    width:min(52vw, 74svh, 680px);
     transform:translateY(-50%); pointer-events:none;
   }
   .hero-art svg{ display:block; width:100%; height:auto; aspect-ratio:1/1; overflow:visible; }
@@ -168,13 +168,16 @@
   @media (max-width:1179px){
     .hero{
       flex-direction:column; justify-content:center;
-      padding:clamp(5.2rem,10vh,6rem) 0 clamp(2.6rem,6vh,3.5rem);
-      padding:clamp(5.2rem,10svh,6rem) 0 clamp(2.6rem,6svh,3.5rem);
+      padding:clamp(4.4rem,8vh,5.5rem) 0 clamp(2.2rem,5vh,3.2rem);
+      padding:clamp(4.4rem,8svh,5.5rem) 0 clamp(2.2rem,5svh,3.2rem);
+    }
+    .hero::before{
+      background:radial-gradient(64% 38% at 50% 34%, rgba(236,230,217,.05), transparent 72%);
     }
     .hero-art{
-      position:relative; right:auto; top:auto; transform:none;
-      width:min(60vw, 40vh, 390px); width:min(60vw, 40svh, 390px);
-      margin:0 auto -.8rem;
+      position:relative; right:auto; top:auto; transform:translateX(-3.5%);
+      width:min(74vw, 44vh, 430px); width:min(74vw, 44svh, 430px);
+      margin:clamp(-4.2rem, -10vw, -2rem) auto clamp(-2.6rem, -6vw, -1.2rem);
     }
     .hero-inner{ display:flex; justify-content:center; }
     .hero-copy{ max-width:580px; }
@@ -182,12 +185,12 @@
   }
   @media (max-width:600px){
     .hero{
-      padding:clamp(4.2rem,9vh,4.8rem) 0 clamp(1.4rem,4vh,2.2rem);
-      padding:clamp(4.2rem,9svh,4.8rem) 0 clamp(1.4rem,4svh,2.2rem);
+      padding:clamp(3.8rem,7.5vh,4.4rem) 0 clamp(1.5rem,4vh,2.2rem);
+      padding:clamp(3.8rem,7.5svh,4.4rem) 0 clamp(1.5rem,4svh,2.2rem);
     }
     .hero-art{
-      width:min(66vw, 35vh, 310px); width:min(66vw, 35svh, 310px);
-      margin:0 auto -.7rem;
+      width:min(86vw, 42vh, 350px); width:min(86vw, 42svh, 350px);
+      margin:clamp(-3.2rem, -9vw, -2rem) auto clamp(-2rem, -5.5vw, -1.1rem);
     }
     .wordmark{
       font-size:clamp(2.4rem,13vw,3.8rem);
@@ -199,10 +202,13 @@
   /* short portrait phones: trim the hero so the jump links fit above the fold */
   @media (max-width:600px) and (max-height:600px){
     .hero{
-      padding:clamp(3.9rem,11vh,4.3rem) 0 clamp(1.1rem,3vh,1.6rem);
-      padding:clamp(3.9rem,11svh,4.3rem) 0 clamp(1.1rem,3svh,1.6rem);
+      padding:clamp(3.6rem,9.5vh,4.1rem) 0 clamp(1.1rem,3vh,1.6rem);
+      padding:clamp(3.6rem,9.5svh,4.1rem) 0 clamp(1.1rem,3svh,1.6rem);
     }
-    .hero-art{ width:min(64vw,32vh,300px); width:min(64vw,32svh,300px); margin:0 auto -.6rem; }
+    .hero-art{
+      width:min(74vw, 35vh, 290px); width:min(74vw, 35svh, 290px);
+      margin:clamp(-2.4rem, -7vw, -1.5rem) auto clamp(-1.6rem, -4.5vw, -.9rem);
+    }
     .jump{ gap:.5rem 1.1rem; margin-top:clamp(.9rem,2.6vh,1.4rem); margin-top:clamp(.9rem,2.6svh,1.4rem); }
   }
   /* short landscape screens: keep the moth beside the copy instead of stacking */
@@ -211,9 +217,12 @@
       flex-direction:row; align-items:center; justify-content:flex-start;
       padding:clamp(3.6rem,12vh,4.8rem) 0 clamp(1rem,4vh,1.8rem);
     }
+    .hero::before{
+      background:radial-gradient(42% 46% at 70% 50%, rgba(236,230,217,.045), transparent 70%);
+    }
     .hero-art{
-      position:absolute; right:1.5vw; top:54%; bottom:auto;
-      width:min(40vw, 76vh, 360px); margin:0; transform:translateY(-50%);
+      position:absolute; right:clamp(1.25rem, 3vw, 2.5rem); top:54%; bottom:auto;
+      width:min(38vw, 72vh, 340px); margin:0; transform:translateY(-50%);
     }
     .hero-inner{ display:block; }
     .hero-copy{ max-width:min(53vw, 520px); }
