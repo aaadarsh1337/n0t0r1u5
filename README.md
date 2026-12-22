@@ -35,3 +35,4 @@ Or push to GitHub/GitLab, connect the repo in Pages, framework preset **None**, 
 - **Tiny backend later:** Cloudflare Workers free tier (guestbook, one-liner paste).
 
 Made for the living.
+# n0t0r1u5
